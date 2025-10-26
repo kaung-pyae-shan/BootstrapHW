@@ -1,0 +1,59 @@
+body {
+   background-color: #e1e1e1;
+}
+
+.menu-panel {
+   margin-top: 20px;
+}
+
+.content-panel {
+   height: 250px;
+   display: flex;
+   flex-direction: column;
+}
+
+.panel-heading {
+   color: #fff;
+   background-color: #337ab7;
+   border-color: #337ab7;
+}
+.content-panel .panel-body {
+   padding: 0;
+   flex: 1;
+   overflow-y: auto;
+}
+
+.collapse-panel {
+   margin-left: 0;
+   margin-right: 0;
+}
+
+.list-group-item {
+   padding: 0;
+}
+
+#headingOne {
+   padding: 10px 15px;
+}
+
+#collapseOne {
+   padding: 0;
+}
+
+#collapseOne ul li {
+   padding:10px 30px;
+}
+
+.folder-content {
+   display: flex;
+   flex-direction: column;
+   background-color: #f4f4f4;
+}
+
+.folder-content-item {
+   padding: 5px 30px;
+}
+
+.glyphicon-folder-open {
+   color: #c8a000;
+}
